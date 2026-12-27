@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://ddxygq.github.io/friends/index.html</loc>
+    
+    <lastmod>2026-12-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/2026/12/27/personal-blog-themes/</loc>
+    
+    <lastmod>2026-12-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ddxygq.github.io/2018/07/02/aliyun-mirror/</loc>
     
     <lastmod>2026-12-27</lastmod>
@@ -200,15 +218,6 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/friends/index.html</loc>
-    
-    <lastmod>2026-12-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ddxygq.github.io/2019/10/11/mysql-id-2-max/</loc>
     
     <lastmod>2026-12-27</lastmod>
@@ -353,7 +362,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter6-homepage/</loc>
+    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter5-login/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -362,7 +371,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter5-login/</loc>
+    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter6-homepage/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -776,7 +785,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/12/31/life-noequal/</loc>
+    <loc>https://ddxygq.github.io/2019/04/28/kafka-producer-consumer/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -785,7 +794,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/04/28/kafka-producer-consumer/</loc>
+    <loc>https://ddxygq.github.io/2018/12/31/life-noequal/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -812,7 +821,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/09/04/hive-orc/</loc>
+    <loc>https://ddxygq.github.io/2019/04/08/hive-udf/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -821,7 +830,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/04/08/hive-udf/</loc>
+    <loc>https://ddxygq.github.io/2018/09/04/hive-orc/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -1013,6 +1022,20 @@
   </url>
   
   <url>
+    <loc>https://ddxygq.github.io/tags/seo/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/%E6%B5%81%E9%87%8F/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://ddxygq.github.io/tags/hexo/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -1028,20 +1051,6 @@
   
   <url>
     <loc>https://ddxygq.github.io/tags/gitment/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/seo/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/%E6%B5%81%E9%87%8F/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1125,6 +1134,13 @@
   </url>
   
   <url>
+    <loc>https://ddxygq.github.io/tags/%E6%8A%95%E8%B5%84%E7%AC%94%E8%AE%B0/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://ddxygq.github.io/tags/%E7%BD%91%E7%BB%9C%E5%8D%8F%E8%AE%AE/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -1139,13 +1155,6 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ddxygq.github.io/tags/spark/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -1153,7 +1162,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/tags/Spring/</loc>
+    <loc>https://ddxygq.github.io/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1161,6 +1170,13 @@
   
   <url>
     <loc>https://ddxygq.github.io/tags/sparkStreaming/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/Spring/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
