@@ -6,22 +6,20 @@
   <meta name="renderer" content="webkit">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" >
   <link rel="dns-prefetch" href="https://ddxygq.github.io">
-  <title>使用Python快速生成二维码 | 柯广的博客</title>
+  <title>使用Python快速生成二维码 | 等待下一个秋</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="description" content="我相信很多人，跟我一样，经常需要生成各种二维码，好在微信中发送，传播，我通常都会用一个几行python代码的脚本快速生成二维码。 想用的时候，随时输入一个命令，就能生成二维码。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="使用Python快速生成二维码">
 <meta property="og:url" content="https://ddxygq.github.io/2019/01/26/python-QR-code/index.html">
-<meta property="og:site_name" content="柯广的博客">
+<meta property="og:site_name" content="等待下一个秋">
 <meta property="og:description" content="我相信很多人，跟我一样，经常需要生成各种二维码，好在微信中发送，传播，我通常都会用一个几行python代码的脚本快速生成二维码。 想用的时候，随时输入一个命令，就能生成二维码。">
 <meta property="og:locale">
-<meta property="og:image" content="https://ddxygq.github.io/2019/01/26/python-QR-code/www.ikeguang.com.jpg">
 <meta property="article:published_time" content="2019-01-26T06:55:37.000Z">
-<meta property="article:modified_time" content="2026-12-26T07:36:15.268Z">
-<meta property="article:author" content="柯广的博客">
+<meta property="article:modified_time" content="2026-12-27T05:02:58.593Z">
+<meta property="article:author" content="等待下一个秋">
 <meta property="article:tag" content="python">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://ddxygq.github.io/2019/01/26/python-QR-code/www.ikeguang.com.jpg">
   
   
     <link rel="icon" href="/image/site-config-img/favicon.ico">
@@ -178,7 +176,7 @@
 <span id="more"></span>
 
 <p>废话不多说，直接上脚本(python 2.7 版本)</p>
-<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> qrcode</span><br><span class="line"><span class="keyword">import</span> sys</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">run</span>(<span class="params">url, path</span>):</span><br><span class="line">    qr_image = qrcode.<span class="title function_ invoke__">make</span>(url)</span><br><span class="line">    qr_image.<span class="title function_ invoke__">save</span>(path)</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">if</span> __name__ == <span class="string">&#x27;__main__&#x27;</span>:</span><br><span class="line">    args = sys.<span class="property">argv</span></span><br><span class="line">    <span class="keyword">if</span> <span class="built_in">len</span>(args) != <span class="number">3</span>:</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&#x27;argv lenth invalid&#x27;</span>)</span><br><span class="line">        <span class="built_in">print</span> <span class="string">&#x27;please input cmd like python qrgenerator.py https://www.baidu.com e:/a.jpg&#x27;</span></span><br><span class="line">        sys.<span class="title function_ invoke__">exit</span>(<span class="number">1</span>)</span><br><span class="line">    <span class="comment"># https://www.baidu.com</span></span><br><span class="line">    url = args[<span class="number">1</span>]</span><br><span class="line">    <span class="comment"># d:/a.png</span></span><br><span class="line">    path = args[<span class="number">2</span>]</span><br><span class="line">    run(url, path)</span><br></pre></td></tr></table></figure>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> qrcode</span><br><span class="line"><span class="keyword">import</span> sys</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">run</span>(<span class="params">url, path</span>):</span><br><span class="line">    qr_image = qrcode.<span class="title function_ invoke__">make</span>(url)</span><br><span class="line">    qr_image.<span class="title function_ invoke__">save</span>(path)</span><br><span class="line"></span><br><span class="line"><span class="keyword">if</span> __name__ == <span class="string">&#x27;__main__&#x27;</span>:</span><br><span class="line">    args = sys.<span class="property">argv</span></span><br><span class="line">    <span class="keyword">if</span> <span class="built_in">len</span>(args) != <span class="number">3</span>:</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&#x27;argv lenth invalid&#x27;</span>)</span><br><span class="line">        <span class="built_in">print</span> <span class="string">&#x27;please input cmd like python qrgenerator.py https://www.baidu.com e:/a.jpg&#x27;</span></span><br><span class="line">        sys.<span class="title function_ invoke__">exit</span>(<span class="number">1</span>)</span><br><span class="line">    <span class="comment"># https://www.baidu.com</span></span><br><span class="line">    url = args[<span class="number">1</span>]</span><br><span class="line">    <span class="comment"># d:/a.png</span></span><br><span class="line">    path = args[<span class="number">2</span>]</span><br><span class="line">    run(url, path)</span><br></pre></td></tr></table></figure>
 <p>这里只需要安装一个qrcode包。</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip install qrcode</span><br></pre></td></tr></table></figure>
 <p>当我，需要二维码的时候，直接命令行输入命令：</p>
@@ -189,9 +187,8 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">qrgenerator.py python脚本路径</span><br><span class="line">https://www.baidu.com 网址</span><br><span class="line">e:/a.jpg 保存二维码的位置</span><br></pre></td></tr></table></figure>
 
 <p>这里，为我的博客网址生成一个二维码，只需输入命令：</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">python qrgenerator.py http://www.ikeguang.com/ www.ikeguang.com.jpg</span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">python qrgenerator.py https://ddxygq.github.io/ blog-qr.jpg</span><br></pre></td></tr></table></figure>
 
-<p><img src="/2019/01/26/python-QR-code/www.ikeguang.com.jpg"></p>
 <hr>
 <p>分享一个大神的人工智能教程。零基础！通俗易懂！风趣幽默！还带黄段子！希望你也加入到人工智能的队伍中来！</p>
 <p><a href="http://www.captainbed.net/blog-ikeguang">点击浏览教程</a></p>
@@ -332,7 +329,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026 柯广的博客
+    		&copy; 2026 等待下一个秋
     	</div>
       	<div class="footer-right">
       		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
@@ -399,6 +396,10 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
           <ul class="article-tag-list" q-show="showTags">
              
               <li class="article-tag-list-item">
+                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+              </li>
+             
+              <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">随笔</a>
               </li>
              
@@ -411,11 +412,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
+                <a href="javascript:void(0)" class="js-tag color3">数学</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">数学</a>
+                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -439,7 +440,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -452,10 +453,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
              
               <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">gitment</a>
-              </li>
-             
-              <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -491,11 +488,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
+                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
+                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -527,7 +524,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
+                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -539,7 +536,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
+                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
               </li>
             
             <div class="clearfix"></div>

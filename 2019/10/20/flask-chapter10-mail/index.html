@@ -6,23 +6,21 @@
   <meta name="renderer" content="webkit">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" >
   <link rel="dns-prefetch" href="https://ddxygq.github.io">
-  <title>第十章-Python3中Web开发框架flask实现邮件功能 | 柯广的博客</title>
+  <title>第十章-Python3中Web开发框架flask实现邮件功能 | 等待下一个秋</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="description" content="代码地址：https:&#x2F;&#x2F;github.com&#x2F;ddxygq&#x2F;PyCode&#x2F;tree&#x2F;master&#x2F;web&#x2F;flask&#x2F;mega_tutorial&#x2F;chapter10-mail&#x2F;app 本文翻译自The Flask Mega-Tutorial Part X: Email Support 这是Flask Mega-Tutorial系列的第十部分，在其中我将告诉你，应用如何向你的用户发送电子邮件，以及">
 <meta property="og:type" content="article">
 <meta property="og:title" content="第十章-Python3中Web开发框架flask实现邮件功能">
 <meta property="og:url" content="https://ddxygq.github.io/2019/10/20/flask-chapter10-mail/index.html">
-<meta property="og:site_name" content="柯广的博客">
+<meta property="og:site_name" content="等待下一个秋">
 <meta property="og:description" content="代码地址：https:&#x2F;&#x2F;github.com&#x2F;ddxygq&#x2F;PyCode&#x2F;tree&#x2F;master&#x2F;web&#x2F;flask&#x2F;mega_tutorial&#x2F;chapter10-mail&#x2F;app 本文翻译自The Flask Mega-Tutorial Part X: Email Support 这是Flask Mega-Tutorial系列的第十部分，在其中我将告诉你，应用如何向你的用户发送电子邮件，以及">
 <meta property="og:locale">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg">
 <meta property="article:published_time" content="2019-10-20T13:28:50.000Z">
-<meta property="article:modified_time" content="2026-12-26T07:36:15.203Z">
-<meta property="article:author" content="柯广的博客">
+<meta property="article:modified_time" content="2026-12-27T05:02:58.585Z">
+<meta property="article:author" content="等待下一个秋">
 <meta property="article:tag" content="flask">
 <meta property="article:tag" content="python">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg">
   
   
     <link rel="icon" href="/image/site-config-img/favicon.ico">
@@ -271,7 +269,6 @@
 <p><code>send_async_email</code>函数现在运行在后台线程中，它通过<code>send_email()</code>的最后一行中的<code>Thread()</code>类来调用。 有了这个改变，电子邮件的发送将在线程中运行，并且当进程完成时，线程将结束并自行清理。 如果你已经配置了一个真正的电子邮件服务器，当你按下密码重置请求表单上的提交按钮时，肯定会注意到访问速度的提升。</p>
 <p>你可能预期只有<code>msg</code>参数会被发送到线程，但正如你在代码中所看到的那样，我也传入了应用实例。 使用线程时，需要牢记Flask的一个重要设计方面。 Flask使用<em>上下文</em>来避免必须跨函数传递参数。 我不打算详细讨论这个问题，但是需要知道的是，有两种类型的上下文，即<em>应用上下文</em>和<em>请求上下文</em>。 在大多数情况下，这些上下文由框架自动管理，但是当应用启动自定义线程时，可能需要手动创建这些线程的上下文。</p>
 <p>许多Flask插件需要应用上下文才能工作，因为这使得他们可以在不传递参数的情况下找到Flask应用实例。这些插件需要知道应用实例的原因是因为它们的配置存储在<code>app.config</code>对象中，这正是Flask-Mail的情况。<code>mail.send()</code>方法需要访问电子邮件服务器的配置值，而这必须通过访问应用属性的方式来实现。 使用<code>with app.app_context()</code>调用创建的应用上下文使得应用实例可以通过来自Flask的<code>current_app</code>变量来进行访问。</p>
-<h2 id="微信公众号"><a href="#微信公众号" class="headerlink" title="微信公众号"></a>微信公众号</h2><p><img src="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg"></p>
 
       
 
@@ -413,7 +410,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026 柯广的博客
+    		&copy; 2026 等待下一个秋
     	</div>
       	<div class="footer-right">
       		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
@@ -480,6 +477,10 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
           <ul class="article-tag-list" q-show="showTags">
              
               <li class="article-tag-list-item">
+                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+              </li>
+             
+              <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">随笔</a>
               </li>
              
@@ -492,11 +493,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
+                <a href="javascript:void(0)" class="js-tag color3">数学</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">数学</a>
+                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -520,7 +521,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -533,10 +534,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
              
               <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">gitment</a>
-              </li>
-             
-              <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -572,11 +569,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
+                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
+                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -608,7 +605,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
+                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -620,7 +617,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
+                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
               </li>
             
             <div class="clearfix"></div>

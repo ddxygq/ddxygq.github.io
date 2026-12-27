@@ -6,73 +6,20 @@
   <meta name="renderer" content="webkit">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" >
   <link rel="dns-prefetch" href="https://ddxygq.github.io">
-  <title>程序员必备的一些数学基础知识 | 柯广的博客</title>
+  <title>程序员必备的一些数学基础知识 | 等待下一个秋</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。  矩阵A(m,n)与矩阵B(n,k)乘积C维度是多少？ 抛一枚硬币，正面表示1，反面表示0，那么取值的数学期望E(x)是多少？">
+  <meta name="description" content="原文部分公式和插图已失效。  作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。  矩阵A(m,n)与矩阵B(n,k)乘积C维度是多少？ 抛一枚硬币，正面表示1，反面表示0，那么取值的数学期望E(x)是多少？">
 <meta property="og:type" content="article">
 <meta property="og:title" content="程序员必备的一些数学基础知识">
 <meta property="og:url" content="https://ddxygq.github.io/2019/07/17/coder-math/index.html">
-<meta property="og:site_name" content="柯广的博客">
-<meta property="og:description" content="作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。  矩阵A(m,n)与矩阵B(n,k)乘积C维度是多少？ 抛一枚硬币，正面表示1，反面表示0，那么取值的数学期望E(x)是多少？">
+<meta property="og:site_name" content="等待下一个秋">
+<meta property="og:description" content="原文部分公式和插图已失效。  作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。  矩阵A(m,n)与矩阵B(n,k)乘积C维度是多少？ 抛一枚硬币，正面表示1，反面表示0，那么取值的数学期望E(x)是多少？">
 <meta property="og:locale">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/header.jpg">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/2.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/3.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/4.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/5.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/6.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/7.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/10.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/11.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/12.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/14.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/15.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/16.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/17.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/18.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/19.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/20.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/21.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/22.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/23.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/24.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/25.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/26.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/27.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/28.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/29.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/30.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/31.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/32.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/33.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/34.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/35.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/36.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/37.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/38.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/39.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/40.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/41.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/42.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/43.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/44.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/45.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/46.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/47.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/48.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/49.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/0.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/1.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/50.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/52.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/53.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg">
 <meta property="article:published_time" content="2019-07-17T12:10:29.000Z">
-<meta property="article:modified_time" content="2026-12-26T07:36:15.201Z">
-<meta property="article:author" content="柯广的博客">
+<meta property="article:modified_time" content="2026-12-27T05:02:58.584Z">
+<meta property="article:author" content="等待下一个秋">
 <meta property="article:tag" content="数学">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/header.jpg">
   
   
     <link rel="icon" href="/image/site-config-img/favicon.ico">
@@ -224,7 +171,10 @@
     
     <div class="article-entry" itemprop="articleBody">
       
-        <p><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/header.jpg"><br>作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。</p>
+        <blockquote>
+<p>原文部分公式和插图已失效。</p>
+</blockquote>
+<p>作为一个标准的程序员，应该有一些基本的数学素养，尤其现在很多人在学习人工智能相关知识。很多程序员可能连这样一些基础的数学问题都回答不上来。</p>
 <ul>
 <li>矩阵<code>A(m,n)</code>与矩阵<code>B(n,k)</code>乘积C维度是多少？</li>
 <li>抛一枚硬币，正面表示1，反面表示0，那么取值的数学期望E(x)是多少？</li>
@@ -233,34 +183,73 @@
 
 <p>作为一个傲娇的程序员，应该要掌握这些数学基础知识，才更有可能码出一个伟大的产品。</p>
 <h1 id="线性代数"><a href="#线性代数" class="headerlink" title="线性代数"></a>线性代数</h1><p><strong>向量</strong> 向量（vector）是由一组实数组成的有序数组，同时具有大小和方向。一个n维向量a是由n个有序实数组成，表示为<br>a &#x3D; [a1, a2, · · · , an]</p>
-<p><strong>矩阵</strong><br><strong>线性映射</strong> 矩阵通常表示一个n维线性空间v到m维线性空间w的一个映射f: v -&gt; w<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/2.png"></p>
-<p>注：为了书写方便，<code>X.T</code>，表示向量X的转置。<br>这里：<code>X(x1,x2,...,xn).T，y(y1,y2,...ym).T</code>，都是列向量。分别表示v,w两个线性空间中的两个向量。A(m,n)是一个<code>m*n</code>的矩阵，描述了从v到w的一个线性映射。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/3.png"><br><strong>转置</strong> 将矩阵行列互换。</p>
+<p><strong>矩阵</strong><br><strong>线性映射</strong> 矩阵通常表示一个n维线性空间v到m维线性空间w的一个映射f: v -&gt; w</p>
+<p>注：为了书写方便，<code>X.T</code>，表示向量X的转置。<br>这里：<code>X(x1,x2,...,xn).T，y(y1,y2,...ym).T</code>，都是列向量。分别表示v,w两个线性空间中的两个向量。A(m,n)是一个<code>m*n</code>的矩阵，描述了从v到w的一个线性映射。</p>
+<p><strong>转置</strong> 将矩阵行列互换。</p>
 <p><strong>加法</strong> 如果A和B 都为m × n的矩阵，则A和B 的加也是m × n的矩阵，其每个元素是A和B相应元素相加。<br>[A + B]ij &#x3D; aij + bij .</p>
 <p><strong>乘法</strong> 如A是k × m矩阵和B 是m × n矩阵，则乘积AB 是一个k × n的矩阵。</p>
 <p><strong>对角矩阵</strong> 对角矩阵是一个主对角线之外的元素皆为0的矩阵。对角线上的元素可以为0或其他值。一个n × n的对角矩阵A满足：<br>[A]ij &#x3D; 0 if i ̸&#x3D; j ∀i, j ∈ {1, · · · , n}</p>
 <p><strong>特征值与特征矢量</strong> 如果一个标量λ和一个非零向量v满足<br>Av &#x3D; λv,<br>则λ和v分别称为矩阵A的特征值和特征向量。</p>
-<p><strong>矩阵分解</strong> 一个矩阵通常可以用一些比较“简单”的矩阵来表示，称为矩阵分解。<br><strong>奇异值分解</strong> 一个m×n的矩阵A的奇异值分解<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/4.png"><br>其中U 和V 分别为m × m和n×n 的正交矩阵，Σ为m × n的对角矩阵，其对角<br>线上的元素称为奇异值（singular value）。<br><strong>特征分解</strong> 一个n × n的方块矩阵A的特征分解（Eigendecomposition）定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/5.png"><br>其中Q为n × n的方块矩阵，其每一列都为A的特征向量，^为对角阵，其每一<br>个对角元素为A的特征值。<br>如果A为对称矩阵，则A可以被分解为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/6.png"><br>其中Q为正交阵。</p>
-<h1 id="微积分"><a href="#微积分" class="headerlink" title="微积分"></a>微积分</h1><p><strong>导数</strong> 对于定义域和值域都是实数域的函数<code>f : R → R</code>，若f(x)在点x0 的某个邻域∆x内，极限<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/7.png"><br>存在，则称函数f(x)在点x0 处可导，<code>f&#39;(x0)</code>称为其导数，或导函数。</p>
+<p><strong>矩阵分解</strong> 一个矩阵通常可以用一些比较“简单”的矩阵来表示，称为矩阵分解。<br><strong>奇异值分解</strong> 一个m×n的矩阵A的奇异值分解</p>
+<p>其中U 和V 分别为m × m和n×n 的正交矩阵，Σ为m × n的对角矩阵，其对角<br>线上的元素称为奇异值（singular value）。<br><strong>特征分解</strong> 一个n × n的方块矩阵A的特征分解（Eigendecomposition）定义为</p>
+<p>其中Q为n × n的方块矩阵，其每一列都为A的特征向量，^为对角阵，其每一<br>个对角元素为A的特征值。<br>如果A为对称矩阵，则A可以被分解为</p>
+<p>其中Q为正交阵。</p>
+<h1 id="微积分"><a href="#微积分" class="headerlink" title="微积分"></a>微积分</h1><p><strong>导数</strong> 对于定义域和值域都是实数域的函数<code>f : R → R</code>，若f(x)在点x0 的某个邻域∆x内，极限</p>
+<p>存在，则称函数f(x)在点x0 处可导，<code>f&#39;(x0)</code>称为其导数，或导函数。</p>
 <p>若函数f(x)在其定义域包含的某区间内每一个点都可导，那么也可以说函数f(x)在这个区间内可导。连续函数不一定可导，可导函数一定连续。例如函数|x|为连续函数，但在点x &#x3D; 0处不可导。</p>
-<h3 id="导数法则"><a href="#导数法则" class="headerlink" title="导数法则"></a>导数法则</h3><p><strong>加法法则</strong> <code>y = f(x),z = g(x)</code>则<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/10.png"><br><strong>乘法法则</strong><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/11.png"><br><strong>链式法则</strong> 求复合函数导数的一个法则，是在微积分中计算导数的一种常用方法。若<code>x ∈ R，y = g(x) ∈ R，z = f(y) ∈ R</code>，则<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/12.png"></p>
-<h3 id="Logistic-函数"><a href="#Logistic-函数" class="headerlink" title="Logistic 函数"></a>Logistic 函数</h3><p>Logistic函数是一种常用的S形函数，是比利时数学家 Pierre François Verhulst在<code>1844-1845</code>年研究种群数量的增长模型时提出命名的，最初作为一种生<br>态学模型。<br>Logistic函数定义为：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/14.png"><br>当参数为<code>(k = 1, x0 = 0, L = 1)</code>时，logistic函数称为标准logistic函数，记<br>为<code>σ(x)</code>。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/15.png"><br>标准logistic函数在机器学习中使用得非常广泛，经常用来将一个实数空间的数映射到(0, 1)区间。标准<code>logistic</code>函数的导数为：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/16.png"></p>
-<h3 id="softmax-函数"><a href="#softmax-函数" class="headerlink" title="softmax 函数"></a>softmax 函数</h3><p>softmax函数是将多个标量映射为一个概率分布。对于<code>K</code>个标量<code>x1, · · · , xK</code>，<code>softmax</code> 函数定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/17.png"><br>这样，我们可以将<code>K</code>个变量<code>x1, · · · , xK</code>转换为一个分布：<code>z1, · · · , zK</code>，满足<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/18.png"><br>当softmax 函数的输入为K 维向量x时，<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/19.png"><br>其中，1K &#x3D; [1, · · · , 1]K×1 是K 维的全1向量。其导数为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/20.png"></p>
+<h3 id="导数法则"><a href="#导数法则" class="headerlink" title="导数法则"></a>导数法则</h3><p><strong>加法法则</strong> <code>y = f(x),z = g(x)</code>则</p>
+<p><strong>乘法法则</strong></p>
+<p><strong>链式法则</strong> 求复合函数导数的一个法则，是在微积分中计算导数的一种常用方法。若<code>x ∈ R，y = g(x) ∈ R，z = f(y) ∈ R</code>，则</p>
+<h3 id="Logistic-函数"><a href="#Logistic-函数" class="headerlink" title="Logistic 函数"></a>Logistic 函数</h3><p>Logistic函数是一种常用的S形函数，是比利时数学家 Pierre François Verhulst在<code>1844-1845</code>年研究种群数量的增长模型时提出命名的，最初作为一种生<br>态学模型。<br>Logistic函数定义为：</p>
+<p>当参数为<code>(k = 1, x0 = 0, L = 1)</code>时，logistic函数称为标准logistic函数，记<br>为<code>σ(x)</code>。</p>
+<p>标准logistic函数在机器学习中使用得非常广泛，经常用来将一个实数空间的数映射到(0, 1)区间。标准<code>logistic</code>函数的导数为：</p>
+<h3 id="softmax-函数"><a href="#softmax-函数" class="headerlink" title="softmax 函数"></a>softmax 函数</h3><p>softmax函数是将多个标量映射为一个概率分布。对于<code>K</code>个标量<code>x1, · · · , xK</code>，<code>softmax</code> 函数定义为</p>
+<p>这样，我们可以将<code>K</code>个变量<code>x1, · · · , xK</code>转换为一个分布：<code>z1, · · · , zK</code>，满足</p>
+<p>当softmax 函数的输入为K 维向量x时，</p>
+<p>其中，1K &#x3D; [1, · · · , 1]K×1 是K 维的全1向量。其导数为</p>
 <h1 id="数学优化"><a href="#数学优化" class="headerlink" title="数学优化"></a>数学优化</h1><p><strong>离散优化和连续优化</strong>:根据输入变量x的值域是否为实数域，数学优化问题可以分为离散优化问题和连续优化问题。</p>
 <p><strong>无约束优化和约束优化</strong>:在连续优化问题中，根据是否有变量的约束条件，可以将优化问题分为无约束优化问题和约束优化问题。</p>
-<h3 id="优化算法"><a href="#优化算法" class="headerlink" title="优化算法"></a>优化算法</h3><p><strong>全局最优和局部最优</strong><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/21.png"><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/22.png"><br>海赛矩阵</p>
-<p><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/23.png"><br>《运筹学里面有讲》，前面一篇文章计算梯度步长的时候也用到了：<br>梯度下降算法</p>
-<p><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/24.png"><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/25.png"></p>
+<h3 id="优化算法"><a href="#优化算法" class="headerlink" title="优化算法"></a>优化算法</h3><p><strong>全局最优和局部最优</strong></p>
+<p>海赛矩阵</p>
+<p>《运筹学里面有讲》，前面一篇文章计算梯度步长的时候也用到了：<br>梯度下降算法</p>
 <h3 id="梯度"><a href="#梯度" class="headerlink" title="梯度"></a>梯度</h3><p>梯度的本意是一个向量（矢量），表示某一函数在该点处的方向导数沿着该方向取得最大值，即函数在该点处沿着该方向（此梯度的方向）变化最快，变化率最大（为该梯度的模）。</p>
-<p><strong>梯度下降法</strong><br>梯度下降法（Gradient Descent Method），也叫最速下降法（Steepest Descend Method），经常用来求解无约束优化的极小值问题。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/26.png"><br>梯度下降法的过程如图所示。曲线是等高线（水平集），即函数f为不同常数的集合构成的曲线。红色的箭头指向该点梯度的反方向（梯度方向与通过该点的等高线垂直）。沿着梯度下降方向，将最终到达函数f 值的局部最优解。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/27.png"><br><strong>梯度上升法</strong><br>如果我们要求解一个最大值问题，就需要向梯度正方向迭代进行搜索，逐渐接近函数的局部极大值点，这个过程则被称为梯度上升法。</p>
+<p><strong>梯度下降法</strong><br>梯度下降法（Gradient Descent Method），也叫最速下降法（Steepest Descend Method），经常用来求解无约束优化的极小值问题。</p>
+<p>梯度下降法的过程如图所示。曲线是等高线（水平集），即函数f为不同常数的集合构成的曲线。红色的箭头指向该点梯度的反方向（梯度方向与通过该点的等高线垂直）。沿着梯度下降方向，将最终到达函数f 值的局部最优解。</p>
+<p><strong>梯度上升法</strong><br>如果我们要求解一个最大值问题，就需要向梯度正方向迭代进行搜索，逐渐接近函数的局部极大值点，这个过程则被称为梯度上升法。</p>
 <h1 id="概率论"><a href="#概率论" class="headerlink" title="概率论"></a>概率论</h1><p>概率论主要研究大量随机现象中的数量规律，其应用十分广泛，几乎遍及各个领域。</p>
-<p><strong>离散随机变量</strong><br>如果随机变量X 所可能取的值为有限可列举的，有n个有限取值<br>{x1, · · · , xn},<br>则称X 为离散随机变量。要了解X 的统计规律，就必须知道它取每种可能值xi 的概率，即<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/28.png"><br><code>p(x1), · · · , p(xn)</code>称为离散型随机变量X 的概率分布或分布，并且满足<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/29.png"><br>常见的离散随机概率分布有：<br><strong>伯努利分布</strong><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/30.png"><br><strong>二项分布</strong><br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/31.png"><br><strong>连续随机变量</strong><br>与离散随机变量不同，一些随机变量X 的取值是不可列举的，由全部实数<br>或者由一部分区间组成，比如<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/32.png"><br>则称X 为连续随机变量。<br><strong>概率密度函数</strong><br>连续随机变量X 的概率分布一般用概率密度函数<code>p(x)</code>来描述。<code>p(x)</code>为可积函数，并满足：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/33.png"><br><strong>均匀分布</strong> 若a, b为有限数，[a, b]上的均匀分布的概率密度函数定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/34.png"></p>
-<p><strong>正态分布</strong> 又名高斯分布，是自然界最常见的一种分布，并且具有很多良好的性质，在很多领域都有非常重要的影响力，其概率密度函数为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/35.png"><br>其中，<code>σ &gt; 0，µ</code>和<code>σ</code> 均为常数。若随机变量X 服从一个参数为<code>µ</code>和<code>σ</code> 的概率分布，简记为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/36.png"><br>当<code>µ = 0，σ = 1</code>时，称为标准正态分布。<br>均匀分布和正态分布的概率密度函数图：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/37.png"><br><strong>累积分布函数</strong><br>对于一个随机变量X，其累积分布函数是随机变量X 的取值小于等于x的概率。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/38.png"><br>以连续随机变量X 为例，累积分布函数定义为：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/39.png"><br>其中p(x)为概率密度函数，标准正态分布的累计分布函数:<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/40.png"><br><strong>随机向量</strong><br>随机向量是指一组随机变量构成的向量。如果<code>X1, X2, · · · , Xn</code> 为n个随机变量, 那么称 <code>[X1, X2, · · · , Xn]</code> 为一个 n 维随机向量。一维随机向量称为随机变量。随机向量也分为离散随机向量和连续随机向量。<br>条件概率分布 对于离散随机向量<code>(X, Y)</code>，已知X &#x3D; x的条件下，随机变量<code>Y = y </code>的条件概率为：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/41.png"><br>对于二维连续随机向量(X, Y )，已知X &#x3D; x的条件下，随机变量Y &#x3D; y 的条件概率密度函数为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/42.png"></p>
-<h3 id="期望和方差"><a href="#期望和方差" class="headerlink" title="期望和方差"></a>期望和方差</h3><p><strong>期望</strong> 对于离散变量X，其概率分布为<code>p(x1), · · · , p(xn)</code>，X 的期望（expectation）或均值定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/43.png"><br>对于连续随机变量X，概率密度函数为p(x)，其期望定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/44.png"><br><strong>方差</strong> 随机变量X 的方差（variance）用来定义它的概率分布的离散程度，定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/45.png"><br><strong>标准差</strong> 随机变量 X 的方差也称为它的二阶矩。X 的根方差或标准差。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/46.png"><br><strong>协方差</strong> 两个连续随机变量X 和Y 的协方差（covariance）用来衡量两个随机变量的分布之间的总体变化性，定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/47.png"><br>协方差经常也用来衡量两个随机变量之间的线性相关性。如果两个随机变量的协方差为0，那么称这两个随机变量是线性不相关。两个随机变量之间没有线性相关性，并非表示它们之间独立的，可能存在某种非线性的函数关系。反之，如果X 与Y 是统计独立的，那么它们之间的协方差一定为0。</p>
+<p><strong>离散随机变量</strong><br>如果随机变量X 所可能取的值为有限可列举的，有n个有限取值<br>{x1, · · · , xn},<br>则称X 为离散随机变量。要了解X 的统计规律，就必须知道它取每种可能值xi 的概率，即</p>
+<p><code>p(x1), · · · , p(xn)</code>称为离散型随机变量X 的概率分布或分布，并且满足</p>
+<p>常见的离散随机概率分布有：<br><strong>伯努利分布</strong></p>
+<p><strong>二项分布</strong></p>
+<p><strong>连续随机变量</strong><br>与离散随机变量不同，一些随机变量X 的取值是不可列举的，由全部实数<br>或者由一部分区间组成，比如</p>
+<p>则称X 为连续随机变量。<br><strong>概率密度函数</strong><br>连续随机变量X 的概率分布一般用概率密度函数<code>p(x)</code>来描述。<code>p(x)</code>为可积函数，并满足：</p>
+<p><strong>均匀分布</strong> 若a, b为有限数，[a, b]上的均匀分布的概率密度函数定义为</p>
+<p><strong>正态分布</strong> 又名高斯分布，是自然界最常见的一种分布，并且具有很多良好的性质，在很多领域都有非常重要的影响力，其概率密度函数为</p>
+<p>其中，<code>σ &gt; 0，µ</code>和<code>σ</code> 均为常数。若随机变量X 服从一个参数为<code>µ</code>和<code>σ</code> 的概率分布，简记为</p>
+<p>当<code>µ = 0，σ = 1</code>时，称为标准正态分布。<br>均匀分布和正态分布的概率密度函数图：</p>
+<p><strong>累积分布函数</strong><br>对于一个随机变量X，其累积分布函数是随机变量X 的取值小于等于x的概率。</p>
+<p>以连续随机变量X 为例，累积分布函数定义为：</p>
+<p>其中p(x)为概率密度函数，标准正态分布的累计分布函数:</p>
+<p><strong>随机向量</strong><br>随机向量是指一组随机变量构成的向量。如果<code>X1, X2, · · · , Xn</code> 为n个随机变量, 那么称 <code>[X1, X2, · · · , Xn]</code> 为一个 n 维随机向量。一维随机向量称为随机变量。随机向量也分为离散随机向量和连续随机向量。<br>条件概率分布 对于离散随机向量<code>(X, Y)</code>，已知X &#x3D; x的条件下，随机变量<code>Y = y </code>的条件概率为：</p>
+<p>对于二维连续随机向量(X, Y )，已知X &#x3D; x的条件下，随机变量Y &#x3D; y 的条件概率密度函数为</p>
+<h3 id="期望和方差"><a href="#期望和方差" class="headerlink" title="期望和方差"></a>期望和方差</h3><p><strong>期望</strong> 对于离散变量X，其概率分布为<code>p(x1), · · · , p(xn)</code>，X 的期望（expectation）或均值定义为</p>
+<p>对于连续随机变量X，概率密度函数为p(x)，其期望定义为</p>
+<p><strong>方差</strong> 随机变量X 的方差（variance）用来定义它的概率分布的离散程度，定义为</p>
+<p><strong>标准差</strong> 随机变量 X 的方差也称为它的二阶矩。X 的根方差或标准差。</p>
+<p><strong>协方差</strong> 两个连续随机变量X 和Y 的协方差（covariance）用来衡量两个随机变量的分布之间的总体变化性，定义为</p>
+<p>协方差经常也用来衡量两个随机变量之间的线性相关性。如果两个随机变量的协方差为0，那么称这两个随机变量是线性不相关。两个随机变量之间没有线性相关性，并非表示它们之间独立的，可能存在某种非线性的函数关系。反之，如果X 与Y 是统计独立的，那么它们之间的协方差一定为0。</p>
 <h3 id="随机过程"><a href="#随机过程" class="headerlink" title="随机过程"></a>随机过程</h3><p>随机过程（stochastic process）是一组随机变量Xt 的集合，其中t属于一个索引（index）集合T 。索引集合T 可以定义在时间域或者空间域，但一般为时间域，以实数或正数表示。当t为实数时，随机过程为连续随机过程；当t为整数时，为离散随机过程。日常生活中的很多例子包括股票的波动、语音信号、身高的变化等都可以看作是随机过程。常见的和时间相关的随机过程模型包括贝努力过程、随机游走、马尔可夫过程等。</p>
-<p><strong>马尔可夫过程</strong> 指一个随机过程在给定现在状态及所有过去状态情况下，其未来状态的条件概率分布仅依赖于当前状态。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/48.png"><br>其中X0:t 表示变量集合X0, X1, · · · , Xt，x0:t 为在状态空间中的状态序列。<br><strong>马尔可夫链</strong> 离散时间的马尔可夫过程也称为马尔可夫链（Markov chain）。如果一个马尔可夫链的条件概率<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/49.png"><br>马尔可夫的使用可以看前面一篇写的有意思的文章：<br><a href="https://mp.weixin.qq.com/s/2fyjOSSKXxvrCawTWR_2ow">女朋友的心思你能猜得到吗？——马尔可夫链告诉你</a></p>
+<p><strong>马尔可夫过程</strong> 指一个随机过程在给定现在状态及所有过去状态情况下，其未来状态的条件概率分布仅依赖于当前状态。</p>
+<p>其中X0:t 表示变量集合X0, X1, · · · , Xt，x0:t 为在状态空间中的状态序列。<br><strong>马尔可夫链</strong> 离散时间的马尔可夫过程也称为马尔可夫链（Markov chain）。如果一个马尔可夫链的条件概率</p>
+<p>马尔可夫的使用可以看前面一篇写的有意思的文章：<br><a href="https://mp.weixin.qq.com/s/2fyjOSSKXxvrCawTWR_2ow">女朋友的心思你能猜得到吗？——马尔可夫链告诉你</a></p>
 <p>随机过程还有高斯过程，比较复杂，这里就不详细说明了。</p>
 <h1 id="信息论"><a href="#信息论" class="headerlink" title="信息论"></a>信息论</h1><p>信息论（information theory）是数学、物理、统计、计算机科学等多个学科的交叉领域。信息论是由 Claude Shannon最早提出的，主要研究信息的量化、存储和通信等方法。在机器学习相关领域，信息论也有着大量的应用。比如特征抽取、统计推断、自然语言处理等。</p>
-<h3 id="自信息和熵"><a href="#自信息和熵" class="headerlink" title="自信息和熵"></a>自信息和熵</h3><p>在信息论中，熵用来衡量一个随机事件的不确定性。假设对一个随机变量X（取值集合为C概率分布为<code>p(x), x ∈ C</code>）进行编码，自信息I(x)是变量X &#x3D; x时的信息量或编码长度，定义为<br>I(x) &#x3D; − log(p(x)),<br>那么随机变量X 的平均编码长度，即熵定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/0.png"><br>其中当p(x) &#x3D; 0时，我们定义0log0 &#x3D; 0<br>熵是一个随机变量的平均编码长度，即自信息的数学期望。熵越高，则随机变量的信息越多；熵越低，则信息越少。如果变量X 当且仅当在x时<code>p(x) = 1</code>，则熵为0。也就是说，对于一个确定的信息，其熵为0，信息量也为0。如果其概率分布为一个均匀分布，则熵最大。假设一个随机变量X 有三种可能值x1, x2, x3，不同概率分布对应的熵如下：<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/1.png"><br><strong>联合熵和条件熵</strong> 对于两个离散随机变量X 和Y ，假设X 取值集合为X；Y 取值集合为Y，其联合概率分布满足为<code>p(x, y)</code>，则X 和Y 的联合熵（Joint Entropy）为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/50.png"><br>X 和Y 的条件熵为<br><strong>互信息</strong> 互信息（mutual information）是衡量已知一个变量时，另一个变量不确定性的减少程度。两个离散随机变量X 和Y 的互信息定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/52.png"><br>交叉熵和散度<br>交叉熵 对应分布为p(x)的随机变量，熵H(p)表示其最优编码长度。交叉熵是按照概率分布q 的最优编码对真实分布为p的信息进行编码的长度，定义为<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/coder-math/53.png"><br>在给定p的情况下，如果q 和p越接近，交叉熵越小；如果q 和p越远，交叉熵就越大。<br><img src="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg" alt="微信扫码关注"></p>
+<h3 id="自信息和熵"><a href="#自信息和熵" class="headerlink" title="自信息和熵"></a>自信息和熵</h3><p>在信息论中，熵用来衡量一个随机事件的不确定性。假设对一个随机变量X（取值集合为C概率分布为<code>p(x), x ∈ C</code>）进行编码，自信息I(x)是变量X &#x3D; x时的信息量或编码长度，定义为<br>I(x) &#x3D; − log(p(x)),<br>那么随机变量X 的平均编码长度，即熵定义为</p>
+<p>其中当p(x) &#x3D; 0时，我们定义0log0 &#x3D; 0<br>熵是一个随机变量的平均编码长度，即自信息的数学期望。熵越高，则随机变量的信息越多；熵越低，则信息越少。如果变量X 当且仅当在x时<code>p(x) = 1</code>，则熵为0。也就是说，对于一个确定的信息，其熵为0，信息量也为0。如果其概率分布为一个均匀分布，则熵最大。假设一个随机变量X 有三种可能值x1, x2, x3，不同概率分布对应的熵如下：</p>
+<p><strong>联合熵和条件熵</strong> 对于两个离散随机变量X 和Y ，假设X 取值集合为X；Y 取值集合为Y，其联合概率分布满足为<code>p(x, y)</code>，则X 和Y 的联合熵（Joint Entropy）为</p>
+<p>X 和Y 的条件熵为<br><strong>互信息</strong> 互信息（mutual information）是衡量已知一个变量时，另一个变量不确定性的减少程度。两个离散随机变量X 和Y 的互信息定义为</p>
+<p>交叉熵和散度<br>交叉熵 对应分布为p(x)的随机变量，熵H(p)表示其最优编码长度。交叉熵是按照概率分布q 的最优编码对真实分布为p的信息进行编码的长度，定义为</p>
+<p>在给定p的情况下，如果q 和p越接近，交叉熵越小；如果q 和p越远，交叉熵就越大。</p>
 
       
 
@@ -398,7 +387,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026 柯广的博客
+    		&copy; 2026 等待下一个秋
     	</div>
       	<div class="footer-right">
       		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
@@ -465,6 +454,10 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
           <ul class="article-tag-list" q-show="showTags">
              
               <li class="article-tag-list-item">
+                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+              </li>
+             
+              <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">随笔</a>
               </li>
              
@@ -477,11 +470,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
+                <a href="javascript:void(0)" class="js-tag color3">数学</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">数学</a>
+                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -505,7 +498,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -518,10 +511,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
              
               <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">gitment</a>
-              </li>
-             
-              <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -557,11 +546,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
+                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
+                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -593,7 +582,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
+                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -605,7 +594,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
+                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
               </li>
             
             <div class="clearfix"></div>

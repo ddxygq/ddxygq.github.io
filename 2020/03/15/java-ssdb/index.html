@@ -6,23 +6,20 @@
   <meta name="renderer" content="webkit">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" >
   <link rel="dns-prefetch" href="https://ddxygq.github.io">
-  <title>java使用内存数据库ssdb | 柯广的博客</title>
+  <title>java使用内存数据库ssdb | 等待下一个秋</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="description" content="看这篇文章的同学，redis相信你一定很熟悉了，ssdb是一个功能类似于redis，性能稍弱于redis的高性能数据库，主要是可以使用磁盘代替内存，使得小内存可以胜任请求不高的大部分场景，从而节约资源。ssdb官方是这样评价的 ： 一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis. ssdb官方链接 1. 特性 替代 Redis 数据库, Redis 的 100 倍容量">
 <meta property="og:type" content="article">
 <meta property="og:title" content="java使用内存数据库ssdb">
 <meta property="og:url" content="https://ddxygq.github.io/2020/03/15/java-ssdb/index.html">
-<meta property="og:site_name" content="柯广的博客">
+<meta property="og:site_name" content="等待下一个秋">
 <meta property="og:description" content="看这篇文章的同学，redis相信你一定很熟悉了，ssdb是一个功能类似于redis，性能稍弱于redis的高性能数据库，主要是可以使用磁盘代替内存，使得小内存可以胜任请求不高的大部分场景，从而节约资源。ssdb官方是这样评价的 ： 一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis. ssdb官方链接 1. 特性 替代 Redis 数据库, Redis 的 100 倍容量">
 <meta property="og:locale">
-<meta property="og:image" content="http://qiniu.ikeguang.com/ikeguang.com/image/java-ssdb/java-ssdb.png">
-<meta property="og:image" content="http://qiniu.ikeguang.com/ikeguang.com/image/java-ssdb/java-ssdb2.png">
 <meta property="article:published_time" content="2020-03-15T03:35:55.000Z">
-<meta property="article:modified_time" content="2026-12-27T04:11:30.003Z">
-<meta property="article:author" content="柯广的博客">
+<meta property="article:modified_time" content="2026-12-27T05:02:58.592Z">
+<meta property="article:author" content="等待下一个秋">
 <meta property="article:tag" content="java">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://qiniu.ikeguang.com/ikeguang.com/image/java-ssdb/java-ssdb.png">
   
   
     <link rel="icon" href="/image/site-config-img/favicon.ico">
@@ -174,7 +171,7 @@
     
     <div class="article-entry" itemprop="articleBody">
       
-        <p>看这篇文章的同学，<code>redis</code>相信你一定很熟悉了，<code>ssdb</code>是一个功能类似于<code>redis</code>，性能稍弱于<code>redis</code>的高性能数据库，主要是可以使用磁盘代替内存，使得小内存可以胜任请求不高的大部分场景，从而节约资源。<code>ssdb</code>官方是这样评价的 ： 一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis.<br><img src="http://qiniu.ikeguang.com/ikeguang.com/image/java-ssdb/java-ssdb.png"></p>
+        <p>看这篇文章的同学，<code>redis</code>相信你一定很熟悉了，<code>ssdb</code>是一个功能类似于<code>redis</code>，性能稍弱于<code>redis</code>的高性能数据库，主要是可以使用磁盘代替内存，使得小内存可以胜任请求不高的大部分场景，从而节约资源。<code>ssdb</code>官方是这样评价的 ： 一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis.</p>
 <p><a href="http://ssdb.io/zh_cn/">ssdb官方链接</a></p>
 <h2 id="1-特性"><a href="#1-特性" class="headerlink" title="1. 特性"></a>1. 特性</h2><ul>
 <li>替代 Redis 数据库, Redis 的 100 倍容量</li>
@@ -192,7 +189,7 @@
 
 <h2 id="3-启动"><a href="#3-启动" class="headerlink" title="3. 启动"></a>3. 启动</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># start master</span></span><br><span class="line">./ssdb-server ssdb.conf</span><br><span class="line"></span><br><span class="line"><span class="comment"># or start as daemon</span></span><br><span class="line">./ssdb-server <span class="attr">-d</span> ssdb.conf</span><br></pre></td></tr></table></figure>
 
-<h2 id="4-与redis性能对比"><a href="#4-与redis性能对比" class="headerlink" title="4. 与redis性能对比"></a>4. 与<code>redis</code>性能对比</h2><p><img src="http://qiniu.ikeguang.com/ikeguang.com/image/java-ssdb/java-ssdb2.png"></p>
+<h2 id="4-与redis性能对比"><a href="#4-与redis性能对比" class="headerlink" title="4. 与redis性能对比"></a>4. 与<code>redis</code>性能对比</h2><p>原性能对比图已失效。</p>
 <h2 id="5-java-读写ssdb"><a href="#5-java-读写ssdb" class="headerlink" title="5. java 读写ssdb"></a>5. java 读写ssdb</h2><p><code>java</code>操作<code>ssdb</code>需要的<code>maven</code>依赖：</p>
 <figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">dependency</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">groupId</span>&gt;</span>com.lovver<span class="tag">&lt;/<span class="name">groupId</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">artifactId</span>&gt;</span>ssdbj<span class="tag">&lt;/<span class="name">artifactId</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">version</span>&gt;</span>0.0.1<span class="tag">&lt;/<span class="name">version</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">dependency</span>&gt;</span></span><br></pre></td></tr></table></figure>
 
@@ -350,7 +347,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026 柯广的博客
+    		&copy; 2026 等待下一个秋
     	</div>
       	<div class="footer-right">
       		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
@@ -417,6 +414,10 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
           <ul class="article-tag-list" q-show="showTags">
              
               <li class="article-tag-list-item">
+                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+              </li>
+             
+              <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">随笔</a>
               </li>
              
@@ -429,11 +430,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
+                <a href="javascript:void(0)" class="js-tag color3">数学</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">数学</a>
+                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -457,7 +458,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -470,10 +471,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
              
               <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">gitment</a>
-              </li>
-             
-              <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -509,11 +506,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
+                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
+                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -545,7 +542,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
+                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -557,7 +554,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
+                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
               </li>
             
             <div class="clearfix"></div>

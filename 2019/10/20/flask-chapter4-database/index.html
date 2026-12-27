@@ -6,22 +6,21 @@
   <meta name="renderer" content="webkit">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" >
   <link rel="dns-prefetch" href="https://ddxygq.github.io">
-  <title>第四章-Python3中Web开发框架flask操作数据库 | 柯广的博客</title>
+  <title>第四章-Python3中Web开发框架flask操作数据库 | 等待下一个秋</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="description" content="代码地址：https:&#x2F;&#x2F;github.com&#x2F;ddxygq&#x2F;PyCode&#x2F;tree&#x2F;master&#x2F;web&#x2F;flask&#x2F;mega_tutorial&#x2F;chapter4-database&#x2F;app sqlalchemy 数据库操作本文翻译自 The Flask Mega-Tutorial Part IV: Database 在Flask Mega-Tutorial系列的第四部分，我将告诉你如何使用数据库">
 <meta property="og:type" content="article">
 <meta property="og:title" content="第四章-Python3中Web开发框架flask操作数据库">
 <meta property="og:url" content="https://ddxygq.github.io/2019/10/20/flask-chapter4-database/index.html">
-<meta property="og:site_name" content="柯广的博客">
+<meta property="og:site_name" content="等待下一个秋">
 <meta property="og:description" content="代码地址：https:&#x2F;&#x2F;github.com&#x2F;ddxygq&#x2F;PyCode&#x2F;tree&#x2F;master&#x2F;web&#x2F;flask&#x2F;mega_tutorial&#x2F;chapter4-database&#x2F;app sqlalchemy 数据库操作本文翻译自 The Flask Mega-Tutorial Part IV: Database 在Flask Mega-Tutorial系列的第四部分，我将告诉你如何使用数据库">
 <meta property="og:locale">
 <meta property="og:image" content="https://camo.githubusercontent.com/f2105717322eb1d2126fc73218283d7cc571d7e6/687474703a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f343936313532382d336437663236643630646433343061642e706e673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430">
 <meta property="og:image" content="https://camo.githubusercontent.com/45034bfacb8f0443c36e619e7fd5f6c6ed10c902/687474703a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f343936313532382d373035376563323530663430626564352e706e673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430">
-<meta property="og:image" content="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg">
 <meta property="article:published_time" content="2019-10-20T03:35:06.000Z">
-<meta property="article:modified_time" content="2026-12-26T07:36:15.206Z">
-<meta property="article:author" content="柯广的博客">
-<meta property="article:tag" content="柯广">
+<meta property="article:modified_time" content="2026-12-27T05:02:58.588Z">
+<meta property="article:author" content="等待下一个秋">
+<meta property="article:tag" content="等待下一个秋">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://camo.githubusercontent.com/f2105717322eb1d2126fc73218283d7cc571d7e6/687474703a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f343936313532382d336437663236643630646433343061642e706e673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430">
   
@@ -298,7 +297,6 @@
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">(venv) $ flask shell</span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span>db</span><br><span class="line">&lt;SQLAlchemy engine=sqlite:////Users/migu7781/Documents/dev/flask/microblog2/app.<span class="property">db</span>&gt;</span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span>User</span><br><span class="line">&lt;<span class="keyword">class</span> <span class="string">&#x27;app.models.User&#x27;</span>&gt;</span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span>Post</span><br><span class="line">&lt;<span class="keyword">class</span> <span class="string">&#x27;app.models.Post&#x27;</span>&gt;</span><br></pre></td></tr></table></figure>
 
 <p>如果运行以上的<code>db</code>, <code>User</code>, <code>Post</code>命令，报 <code>NameError</code>异常，说明 <code>make_shell_context()</code> 没有被Flask注册。最有可能的原因是你的环境变量中没有设定 <code>FLASK_APP=microblog.py</code>。此时你可以回到<a href="https://github.com/luhuisicnu/The-Flask-Mega-Tutorial-zh/blob/master/docs/%E7%AC%AC%E4%B8%80%E7%AB%A0%EF%BC%9AHello%2C%20World!.md">第一章</a>复习一下如何设置<code>FLASK_APP</code>环境变量。如果你经常忘记在新开终端时设置该环境变量，可以如<a href="https://github.com/luhuisicnu/The-Flask-Mega-Tutorial-zh/blob/master/docs/%E7%AC%AC%E4%B8%80%E7%AB%A0%EF%BC%9AHello%2C%20World!.md">第一章</a>末尾处那样，在项目的根目录添加一个名为 <code>.flaskenv</code> 的文件，并将环境变量设置在里面。</p>
-<h2 id="微信公众号"><a href="#微信公众号" class="headerlink" title="微信公众号"></a>微信公众号</h2><p><img src="http://qiniu.ikeguang.com/image/ikeguang.com/ikeguang2.jpg"></p>
 
       
 
@@ -425,7 +423,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026 柯广的博客
+    		&copy; 2026 等待下一个秋
     	</div>
       	<div class="footer-right">
       		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
@@ -492,6 +490,10 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
           <ul class="article-tag-list" q-show="showTags">
              
               <li class="article-tag-list-item">
+                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+              </li>
+             
+              <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">随笔</a>
               </li>
              
@@ -504,11 +506,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
+                <a href="javascript:void(0)" class="js-tag color3">数学</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">数学</a>
+                <a href="javascript:void(0)" class="js-tag color3">bigdata</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -532,7 +534,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color3">赚钱</a>
+                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -545,10 +547,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
              
               <li class="article-tag-list-item">
                 <a href="javascript:void(0)" class="js-tag color3">gitment</a>
-              </li>
-             
-              <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">flink</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -584,11 +582,11 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
+                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">机器学习</a>
+                <a href="javascript:void(0)" class="js-tag color2">matlab</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -620,7 +618,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
+                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
               </li>
              
               <li class="article-tag-list-item">
@@ -632,7 +630,7 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
               </li>
              
               <li class="article-tag-list-item">
-                <a href="javascript:void(0)" class="js-tag color5">sparkStreaming</a>
+                <a href="javascript:void(0)" class="js-tag color1">sqoop</a>
               </li>
             
             <div class="clearfix"></div>
