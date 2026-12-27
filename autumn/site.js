@@ -27,6 +27,37 @@
   document.addEventListener('click', event => {
     if (!event.target.closest('#toggle, #nav')) menu(false);
   });
+  const filters = one('.listing .topics');
+  if (filters) {
+    const links = [...filters.querySelectorAll('[data-tag]')];
+    const rows = [...document.querySelectorAll('.listing .row')].map(row =>
+      [row, JSON.parse(row.dataset.tags)]);
+    function filterPosts() {
+      const query = new URL(location.href).searchParams.get('tag');
+      const current = links.find(link => link.dataset.tag === query) || links[0];
+      for (const link of links) {
+        link.classList.toggle('selected', link === current);
+        link.setAttribute('aria-current', String(link === current));
+      }
+      const tag = current.dataset.tag;
+      for (const [row, tags] of rows) row.hidden = !!tag && !tags.includes(tag);
+    }
+    for (const link of links) {
+      const url = new URL(location.href);
+      if (link.dataset.tag) url.searchParams.set('tag', link.dataset.tag);
+      else url.searchParams.delete('tag');
+      link.href = url;
+      link.onclick = event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        if (link.href !== location.href) history.pushState(null, '', link.href);
+        filterPosts();
+      };
+    }
+    window.addEventListener('popstate', filterPosts);
+    filterPosts();
+  }
+
   const dialog = one('#searchbox');
   const input = dialog.querySelector('input');
   const status = dialog.querySelector('p');

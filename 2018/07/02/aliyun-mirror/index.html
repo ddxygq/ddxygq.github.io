@@ -29,7 +29,7 @@
   <a class="brand" href="/" title="回到首页"><img src="/autumn/leaf.svg" width="36" height="36" alt="">等待下一个秋</a>
   <nav id="nav" aria-label="主导航">
     
-      <a href="/tech/" >计算机技术</a>
+      <a href="/tech/" aria-current="page">计算机技术</a>
     
       <a href="/invest/" >投资笔记</a>
     
@@ -46,7 +46,7 @@
   <a class="back" href="/blog/">← 全部文章</a>
   <h1>阿里云下载镜像失败解决办法</h1>
   <div class="meta"><a href="/about/">ddxygq</a><time>2018-07-02</time>
-    <a href="/tags/%E9%9A%8F%E7%AC%94/"># 随笔</a>
+    <a href="/tags/%E9%9A%8F%E7%AC%94/"># 随笔</a><a href="/tags/%E6%8A%98%E8%85%BE/"># 折腾</a>
   </div>
   <details class="contents" ><summary>文章目录</summary><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%89%E4%B8%A4%E7%A7%8D%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95%EF%BC%9A"><span class="toc-text">有两种解决办法：</span></a></li></ol></details>
   <div class="prose"><p>阿里云有一个镜像网站，网址是<a href="https://mirrors.aliyun.com/apache/">https://mirrors.aliyun.com/apache/</a><br>在公司的时候，发现从这里下载东西很快，因为这是国内的镜像嘛！回到家后，想在自己电脑上虚拟机下载一个hbase，发现出现错误：<br><img src="/2018/07/02/aliyun-mirror/1.png" alt="下载失败"><br>ERROR: certificate common name “img.ucdl.pp.uc.cn” doesn’t match requested host name “mirrors.aliyun.com”.<br>To connect to mirrors.aliyun.com insecurely, use ‘–no-check-certificate’.</p>

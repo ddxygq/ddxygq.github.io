@@ -46,7 +46,7 @@
   <a class="back" href="/blog/">← 全部文章</a>
   <h1>redis内存不够了，python脚本删除redis中过时的key</h1>
   <div class="meta"><a href="/about/">ddxygq</a><time>2018-08-28</time>
-    <a href="/tags/python/"># python</a><a href="/tags/redis/"># redis</a>
+    <a href="/tags/redis/"># redis</a><a href="/tags/python/"># python</a>
   </div>
   
   <div class="prose"><p>redis中的key通常会保留一个有效期，到期后自动删除，可能数据量超出你的预期，这时候就要手动删除某一天的key了，或者说里面的key太多了，很乱，想清理一下。当然了，如果想全部清理，直接flushall就好了。</p>

@@ -30,7 +30,7 @@
   <a class="brand" href="/" title="回到首页"><img src="/autumn/leaf.svg" width="36" height="36" alt="">等待下一个秋</a>
   <nav id="nav" aria-label="主导航">
     
-      <a href="/tech/" >计算机技术</a>
+      <a href="/tech/" aria-current="page">计算机技术</a>
     
       <a href="/invest/" >投资笔记</a>
     
@@ -47,7 +47,7 @@
   <a class="back" href="/blog/">← 全部文章</a>
   <h1>SpringBoot + thymeleaf 实现分页</h1>
   <div class="meta"><a href="/about/">ddxygq</a><time>2019-09-12</time>
-    
+    <a href="/tags/java/"># java</a><a href="/tags/Spring/"># Spring</a>
   </div>
   <details class="contents" ><summary>文章目录</summary><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%88%E6%9E%9C%E5%A6%82%E4%B8%8B"><span class="toc-text">效果如下</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%90%8E%E5%8F%B0%E4%BB%A3%E7%A0%81"><span class="toc-text">后台代码</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-%E6%95%B0%E6%8D%AE%E5%BA%93Config"><span class="toc-text">1. 数据库Config</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%AE%9E%E4%BD%93%E7%B1%BBModel"><span class="toc-text">2. 实体类Model</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Jpa%E6%93%8D%E4%BD%9C%E6%95%B0%E6%8D%AE%E5%BA%93"><span class="toc-text">3. Jpa操作数据库</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-service%E5%B1%82"><span class="toc-text">4. service层</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#service%E5%AE%9E%E7%8E%B0%E5%B1%82"><span class="toc-text">service实现层</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Controller%E5%B1%82"><span class="toc-text">5. Controller层</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#application-properties%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6"><span class="toc-text">application.properties配置文件</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A8%A1%E6%9D%BF%E6%96%87%E4%BB%B6"><span class="toc-text">模板文件</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7"><span class="toc-text">微信公众号</span></a></li></ol></li></ol></details>
   <div class="prose"><p><code>SpringBoot</code>结合<code>Thymeleaf</code>实现分页，很方便。</p>

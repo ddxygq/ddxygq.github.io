@@ -76,6 +76,14 @@ footer div {gap:22px}
 .topics span {align-self:center; margin-right:6px}
 .topics a {padding:4px 10px}
 .topics small {margin-left:4px}
+.listing-head {display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:24px}
+.listing-head h1 {margin:0}
+.listing-head a,.empty-list a {font-size:14px; color:var(--rust)}
+.listing .row[hidden] {display:none}
+.listing .topics .selected {background:var(--button); color:white}
+.empty-list {padding:68px 0; text-align:center; border-top:1px solid var(--line); color:var(--dim)}
+.empty-list svg {width:36px; height:36px; color:var(--rust)}
+.empty-list p {margin:12px 0}
 .reading {max-width:790px}
 .reading h1 {margin-bottom:16px}
 .back {display:inline-block; margin-bottom:22px; color:var(--dim); font-size:14px}
@@ -143,7 +151,9 @@ dialog p {margin:14px 24px; font-size:14px; color:var(--dim)}
   .actions {margin:0; padding:0; gap:1px}
   .actions:before, nav {display:none}
   #toggle {display:grid}
-  nav.open {display:flex; position:absolute; height:auto; top:100%; padding:16px 5%; flex-wrap:wrap; inset-inline:0; border-block:1px solid var(--line); background:var(--page); justify-content:center; gap:20px}
+  .bar {height:auto; min-height:68px; flex-wrap:wrap}
+  .actions {height:68px}
+  nav.open {display:flex; order:1; width:100%; height:auto; padding:14px 0 18px; flex-wrap:wrap; border-top:1px solid var(--line); justify-content:center; gap:20px}
   nav [aria-current]:after {bottom:-5px}
   .hero {min-height:300px}
   .intro h1 {font-size:34px}
