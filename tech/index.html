@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>计算机技术 · 等待下一个秋</title>
+<meta name="author" content="ddxygq">
+<meta name="description" content="ddxygq 的个人博客，记录 Java、Python、大数据开发实践与生活随笔。">
+<link rel="canonical" href="https://ddxygq.github.io/tech/">
+<link rel="icon" href="/autumn/leaf.svg">
+<script>try {document.documentElement.dataset.mode = localStorage.getItem('autumn-mode') || 'light'} catch {}</script>
+<link rel="stylesheet" href="/autumn/site.css">
+<script defer src="/autumn/site.js"></script>
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 0 1 10 3a9.4 9.4 0 1 0 11 11Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="feather" viewBox="0 0 24 24"><path d="M20.5 3.5a5.8 5.8 0 0 0-8.2 0l-8 8L3 21l9.5-1.4L20.6 11a5.6 5.6 0 0 0-.1-7.5ZM2 22 16 8m-6.5 6.5h7.9"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14q5-2 10 .5 5-2.5 10-.5V5Q17 3 12 6v13.5"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.13c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.13c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</svg>
+
+<header class="mast"><div class="wrap bar">
+  <a class="brand" href="/" title="回到首页"><img src="/autumn/leaf.svg" width="36" height="36" alt="">等待下一个秋</a>
+  <nav id="nav" aria-label="主导航">
+    
+      <a href="/tech/" aria-current="page">计算机技术</a>
+    
+      <a href="/invest/" >投资笔记</a>
+    
+      <a href="/about/" >关于我</a>
+    
+  </nav>
+  <div class="actions">
+    <button id="find" aria-label="搜索文章" title="搜索文章（/）"><svg><use href="#search"/></svg></button>
+    <button id="mode" aria-label="切换深色模式"><svg><use href="#moon"/></svg></button>
+    <button id="toggle" aria-label="展开导航" aria-controls="nav" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+  </div>
+</div></header>
+<main class="wrap">
+<section class="inner listing">
+  <div class="listing-head">
+    <h1>计算机技术</h1>
+    <a href="/blog/">全部文章 →</a>
+    
+  </div>
+  
+    <div class="topics" aria-label="按标签筛选" role="group">
+      <a href="/tech/index.html" data-tag="" class="selected" aria-current="true">全部 <small>69</small></a>
+      
+        <a href="/tags/python/" data-tag="python">python <small>27</small></a>
+      
+        <a href="/tags/hive/" data-tag="hive">hive <small>14</small></a>
+      
+        <a href="/tags/flask/" data-tag="flask">flask <small>13</small></a>
+      
+        <a href="/tags/bigdata/" data-tag="bigdata">bigdata <small>10</small></a>
+      
+        <a href="/tags/java/" data-tag="java">java <small>6</small></a>
+      
+        <a href="/tags/%E7%AE%97%E6%B3%95/" data-tag="算法">算法 <small>6</small></a>
+      
+        <a href="/tags/redis/" data-tag="redis">redis <small>5</small></a>
+      
+        <a href="/tags/hbase/" data-tag="hbase">hbase <small>4</small></a>
+      
+        <a href="/tags/mysql/" data-tag="mysql">mysql <small>4</small></a>
+      
+        <a href="/tags/hexo/" data-tag="hexo">hexo <small>3</small></a>
+      
+        <a href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/" data-tag="机器学习">机器学习 <small>3</small></a>
+      
+        <a href="/tags/spark/" data-tag="spark">spark <small>3</small></a>
+      
+        <a href="/tags/flink/" data-tag="flink">flink <small>2</small></a>
+      
+        <a href="/tags/kafka/" data-tag="kafka">kafka <small>2</small></a>
+      
+        <a href="/tags/matlab/" data-tag="matlab">matlab <small>2</small></a>
+      
+        <a href="/tags/%E6%95%B0%E5%AD%A6/" data-tag="数学">数学 <small>1</small></a>
+      
+        <a href="/tags/elasticsearch/" data-tag="elasticsearch">elasticsearch <small>1</small></a>
+      
+        <a href="/tags/yilia/" data-tag="yilia">yilia <small>1</small></a>
+      
+        <a href="/tags/gitment/" data-tag="gitment">gitment <small>1</small></a>
+      
+        <a href="/tags/seo/" data-tag="seo">seo <small>1</small></a>
+      
+        <a href="/tags/%E6%B5%81%E9%87%8F/" data-tag="流量">流量 <small>1</small></a>
+      
+        <a href="/tags/hadoop/" data-tag="hadoop">hadoop <small>1</small></a>
+      
+        <a href="/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8/" data-tag="大数据安全">大数据安全 <small>1</small></a>
+      
+        <a href="/tags/sql/" data-tag="sql">sql <small>1</small></a>
+      
+        <a href="/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/" data-tag="数据库">数据库 <small>1</small></a>
+      
+        <a href="/tags/%E7%9B%91%E6%8E%A7/" data-tag="监控">监控 <small>1</small></a>
+      
+        <a href="/tags/%E6%8A%98%E8%85%BE/" data-tag="折腾">折腾 <small>1</small></a>
+      
+        <a href="/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE/" data-tag="大数据">大数据 <small>1</small></a>
+      
+        <a href="/tags/sparkStreaming/" data-tag="sparkStreaming">sparkStreaming <small>1</small></a>
+      
+        <a href="/tags/Spring/" data-tag="Spring">Spring <small>1</small></a>
+      
+        <a href="/tags/sqoop/" data-tag="sqoop">sqoop <small>1</small></a>
+      
+    </div>
+    
+<div class="row" data-tags="[&#34;spark&#34;]">
+  <a class="row-title" href="/2020/07/08/yarn-spark-container/">cdh中yarn调度spark，container资源倾斜，container集中于一台或几台机器</a>
+  <a class="chip" data-tone="spark" href="/tags/spark/">Spark</a>
+  <time datetime="2020-07-08">2020-07-08</time>
+</div>
+
+<div class="row" data-tags="[&#34;java&#34;]">
+  <a class="row-title" href="/2020/06/22/java-mysql2excel-send/">Java导出mysql表到excel文件，并且通过邮件定时发送报表</a>
+  <a class="chip" data-tone="java" href="/tags/java/">Java</a>
+  <time datetime="2020-06-22">2020-06-22</time>
+</div>
+
+<div class="row" data-tags="[&#34;hbase&#34;]">
+  <a class="row-title" href="/2020/05/23/hbase-count-row/">hbase统计表的行数的3种方法</a>
+  <a class="chip" data-tone="hbase" href="/tags/hbase/">HBase</a>
+  <time datetime="2020-05-23">2020-05-23</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;hbase&#34;]">
+  <a class="row-title" href="/2020/05/22/hive-hbase-usage/">hive关联hbase表</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2020-05-22">2020-05-22</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2020/04/29/hive-string-usage/">hive字符串常用语法</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2020-04-29">2020-04-29</time>
+</div>
+
+<div class="row" data-tags="[&#34;java&#34;]">
+  <a class="row-title" href="/2020/03/15/java-ssdb/">java使用内存数据库ssdb</a>
+  <a class="chip" data-tone="java" href="/tags/java/">Java</a>
+  <time datetime="2020-03-15">2020-03-15</time>
+</div>
+
+<div class="row" data-tags="[&#34;java&#34;]">
+  <a class="row-title" href="/2020/03/15/java-urlencode/">Java url编码(encode)与解码(decode)</a>
+  <a class="chip" data-tone="java" href="/tags/java/">Java</a>
+  <time datetime="2020-03-15">2020-03-15</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;sqoop&#34;]">
+  <a class="row-title" href="/2019/12/20/sqoop-usage/">sqoop用法之mysql与hive数据导入导出</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-12-20">2019-12-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;java&#34;,&#34;Spring&#34;]">
+  <a class="row-title" href="/2019/12/17/spring-issue/">Spring常见问题</a>
+  <a class="chip" data-tone="java" href="/tags/java/">Java</a>
+  <time datetime="2019-12-17">2019-12-17</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2019/12/05/chapter02-hive-wordcount/">第二章——hive入门教程之word count</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2019-12-05">2019-12-05</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;bigdata&#34;]">
+  <a class="row-title" href="/2019/12/03/chapter01-hive-helloworld/">第一章——hive入门教程之hello world</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2019-12-03">2019-12-03</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;,&#34;elasticsearch&#34;]">
+  <a class="row-title" href="/2019/10/22/flask-chapter16-search/">第十六章-Python3中Web开发框架flask使用elasticsearch实现搜索功能</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-22">2019-10-22</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/22/flask-chapter15-optimize/">第十五章-Python3中Web开发框架flask使用蓝图优化应用结构</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-22">2019-10-22</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/21/flask-chapter13-language/">第十三章-Python3中Web开发框架flask文字翻译</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-21">2019-10-21</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter12-datetime/">第十二章-Python3中Web开发框架flask日期时间处理</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter11-beauty/">第十一章-Python3中Web开发框架flask实现样式美化</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter10-mail/">第十章-Python3中Web开发框架flask实现邮件功能</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter9-paging/">第九章-Python3中Web开发框架flask实现分页</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter8-fans/">第八章-Python3中Web开发框架flask实现粉丝关注与取消关注功能</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter7-errorhandle/">第七章-Python3中Web开发框架flask实现错误处理</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter6-homepage/">第六章-Python3中Web开发框架flask实现用户主页和头像</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter5-login/">第五章-Python3中Web开发框架flask用户登陆</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/20/flask-chapter4-database/">第四章-Python3中Web开发框架flask操作数据库</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-20">2019-10-20</time>
+</div>
+
+<div class="row" data-tags="[&#34;mysql&#34;]">
+  <a class="row-title" href="/2019/10/11/mysql-id-2-max/">mysql表数据装满了怎么办？自增id引发的bug。</a>
+  <a class="chip" data-tone="default" href="/tags/mysql/">MySQL</a>
+  <time datetime="2019-10-11">2019-10-11</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;flask&#34;]">
+  <a class="row-title" href="/2019/10/07/flask-chapter3-form/">第三章-Python3中Web开发框架flask实现form表单功能</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-10-07">2019-10-07</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/09/28/python-decorator/">Python装饰器</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-09-28">2019-09-28</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;python&#34;,&#34;mysql&#34;]">
+  <a class="row-title" href="/2019/09/13/python-delete-mysql-bigdatadata/">Python批量删除mysql中千万级大量数据</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-09-13">2019-09-13</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/08/19/flask-request-callback/">Flash延迟请求回调异常：&#39;NoneType&#39; object is not callable</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-08-19">2019-08-19</time>
+</div>
+
+<div class="row" data-tags="[&#34;数学&#34;]">
+  <a class="row-title" href="/2019/07/17/coder-math/">程序员必备的一些数学基础知识</a>
+  <a class="chip" data-tone="default" href="/tags/%E6%95%B0%E5%AD%A6/">数学</a>
+  <time datetime="2019-07-17">2019-07-17</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;bigdata&#34;]">
+  <a class="row-title" href="/2019/06/25/hive-msck-repair-table/">hive 导入大量分区，msck repair 修复元数据报错 Execution Error, return code 1 from org.apache.hadoop.hive.ql.exec.DDLTask</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2019-06-25">2019-06-25</time>
+</div>
+
+<div class="row" data-tags="[&#34;机器学习&#34;]">
+  <a class="row-title" href="/2019/06/18/machine-line/">机器学习快速入门之线性回归</a>
+  <a class="chip" data-tone="default" href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
+  <time datetime="2019-06-18">2019-06-18</time>
+</div>
+
+<div class="row" data-tags="[&#34;seo&#34;,&#34;流量&#34;]">
+  <a class="row-title" href="/2019/06/13/google-search-order/">seo优化Google搜索排名之索引提交工具Google Search Console</a>
+  <a class="chip" data-tone="default" href="/tags/seo/">seo</a>
+  <time datetime="2019-06-13">2019-06-13</time>
+</div>
+
+<div class="row" data-tags="[&#34;折腾&#34;]">
+  <a class="row-title" href="/2019/06/09/qiniu-cdn/">给个人博客图片配置七牛云免费CDN加速</a>
+  <a class="chip" data-tone="default" href="/tags/%E6%8A%98%E8%85%BE/">折腾</a>
+  <time datetime="2019-06-09">2019-06-09</time>
+</div>
+
+<div class="row" data-tags="[&#34;算法&#34;]">
+  <a class="row-title" href="/2019/06/01/svm/">交了3年的女朋友不理我了，她说我连SVM都不会？</a>
+  <a class="chip" data-tone="default" href="/tags/%E7%AE%97%E6%B3%95/">算法</a>
+  <time datetime="2019-06-01">2019-06-01</time>
+</div>
+
+<div class="row" data-tags="[&#34;hexo&#34;]">
+  <a class="row-title" href="/2019/05/13/hexo-google-adsense/">hexo yilia 主题添加 google 广告</a>
+  <a class="chip" data-tone="default" href="/tags/hexo/">hexo</a>
+  <time datetime="2019-05-13">2019-05-13</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;flink&#34;]">
+  <a class="row-title" href="/2019/05/07/flink-stream-table/">flink中数据与表的相互转换</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-05-07">2019-05-07</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;kafka&#34;]">
+  <a class="row-title" href="/2019/04/28/kafka-producer-consumer/">Kafka生产者和消费者工具类</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-04-28">2019-04-28</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;bigdata&#34;]">
+  <a class="row-title" href="/2019/04/08/hive-udf/">hive udf 使用方法</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2019-04-08">2019-04-08</time>
+</div>
+
+<div class="row" data-tags="[&#34;hexo&#34;]">
+  <a class="row-title" href="/2019/03/24/hexo-udefined-page/">Hexo自定义页面的方法</a>
+  <a class="chip" data-tone="default" href="/tags/hexo/">hexo</a>
+  <time datetime="2019-03-24">2019-03-24</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;java&#34;]">
+  <a class="row-title" href="/2019/03/23/mr-output-difffile/">maprecue将两类ip分类去重并且输出到不同目录文件中</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-03-23">2019-03-23</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/03/21/python-install/">Python系列之环境安装</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-03-21">2019-03-21</time>
+</div>
+
+<div class="row" data-tags="[&#34;bigdata&#34;,&#34;flink&#34;]">
+  <a class="row-title" href="/2019/03/21/flink-pv-uv/">使用scala编写flink消费kafka实时计算pv,uv</a>
+  <a class="chip" data-tone="default" href="/tags/bigdata/">大数据</a>
+  <time datetime="2019-03-21">2019-03-21</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/03/17/python-sytnax/">Python语法速查</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-03-17">2019-03-17</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;redis&#34;,&#34;java&#34;]">
+  <a class="row-title" href="/2019/03/14/redis-del-security/">redis 删除大key集合的方法</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-03-14">2019-03-14</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/02/23/py-pyc/">Py文件与.pyc文件</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-02-23">2019-02-23</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/02/23/python-code-chaos/">Python命令行执行脚本乱码</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-02-23">2019-02-23</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;]">
+  <a class="row-title" href="/2019/01/26/python-QR-code/">使用Python快速生成二维码</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2019-01-26">2019-01-26</time>
+</div>
+
+<div class="row" data-tags="[&#34;hexo&#34;,&#34;yilia&#34;,&#34;gitment&#34;]">
+  <a class="row-title" href="/2019/01/12/gitment-issue/">hexo基于yilia主题使用gitment为博客搭建免费中文汉化评论系统</a>
+  <a class="chip" data-tone="default" href="/tags/hexo/">hexo</a>
+  <time datetime="2019-01-12">2019-01-12</time>
+</div>
+
+<div class="row" data-tags="[&#34;mysql&#34;,&#34;sql&#34;,&#34;数据库&#34;]">
+  <a class="row-title" href="/2019/01/05/mysql-unique/">mysql列值不区分大小写的问题</a>
+  <a class="chip" data-tone="default" href="/tags/mysql/">MySQL</a>
+  <time datetime="2019-01-05">2019-01-05</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;python&#34;,&#34;mysql&#34;]">
+  <a class="row-title" href="/2018/12/21/pyhive-mysql/">Python查询hive结果保存到mysql的代码优化历程</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-12-21">2018-12-21</time>
+</div>
+
+<div class="row" data-tags="[&#34;redis&#34;,&#34;大数据&#34;]">
+  <a class="row-title" href="/2018/12/12/redis-usage/">redis 用法总结</a>
+  <a class="chip" data-tone="default" href="/tags/redis/">Redis</a>
+  <time datetime="2018-12-12">2018-12-12</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;bigdata&#34;]">
+  <a class="row-title" href="/2018/11/04/hive-knowledge/">hive 常用知识点</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-11-04">2018-11-04</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2018/10/14/hive-user-table-recover/">hive亿级用户表死而复生的经历</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-10-14">2018-10-14</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;监控&#34;]">
+  <a class="row-title" href="/2018/09/29/python-email/">利用python发送email邮件</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2018-09-29">2018-09-29</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;hbase&#34;]">
+  <a class="row-title" href="/2018/09/26/hive-hbase-user-table/">基于hive关联hbase用户表的创建</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-09-26">2018-09-26</time>
+</div>
+
+<div class="row" data-tags="[&#34;hadoop&#34;,&#34;大数据安全&#34;]">
+  <a class="row-title" href="/2018/09/12/hadoop-security/">spark集群被植入挖矿程序</a>
+  <a class="chip" data-tone="default" href="/tags/hadoop/">hadoop</a>
+  <time datetime="2018-09-12">2018-09-12</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2018/09/04/hive-orc/">hive中orc格式表的数据导入</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-09-04">2018-09-04</time>
+</div>
+
+<div class="row" data-tags="[&#34;redis&#34;,&#34;spark&#34;]">
+  <a class="row-title" href="/2018/08/31/redisauth/">用了redis之后的感悟与总结</a>
+  <a class="chip" data-tone="default" href="/tags/redis/">Redis</a>
+  <time datetime="2018-08-31">2018-08-31</time>
+</div>
+
+<div class="row" data-tags="[&#34;redis&#34;,&#34;kafka&#34;,&#34;spark&#34;]">
+  <a class="row-title" href="/2018/08/29/spark-kafka-partition/">sparkStreaming消费kafka数据分区数少导致的数据拉取慢的问题</a>
+  <a class="chip" data-tone="default" href="/tags/redis/">Redis</a>
+  <time datetime="2018-08-29">2018-08-29</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;redis&#34;]">
+  <a class="row-title" href="/2018/08/28/delete-redis-key/">redis内存不够了，python脚本删除redis中过时的key</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2018-08-28">2018-08-28</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;,&#34;hbase&#34;]">
+  <a class="row-title" href="/2018/08/15/hive-hbase-handler-1-2-1/">重新编译hive-hbase-handler-1.2.1.jar，解决版本不兼容问题</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-08-15">2018-08-15</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2018/08/14/hive-mapjoin-error/">hive MapJoin 异常 ： return code 3 from org.apache.hadoop.hive.ql.exec.mr.MapredLocalTask 的问题</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-08-14">2018-08-14</time>
+</div>
+
+<div class="row" data-tags="[&#34;hive&#34;]">
+  <a class="row-title" href="/2018/08/03/statistic-hive-daily-week-month/">基于历史数据的用户访问次数，每天新老用户，日活，周活，月活的hive计算</a>
+  <a class="chip" data-tone="hive" href="/tags/hive/">Hive</a>
+  <time datetime="2018-08-03">2018-08-03</time>
+</div>
+
+<div class="row" data-tags="[&#34;sparkStreaming&#34;]">
+  <a class="row-title" href="/2018/07/28/sparkStreaming-redis-mysql/">实时统计每天pv,uv的sparkStreaming结合redis结果存入mysql供前端展示</a>
+  <a class="chip" data-tone="default" href="/tags/sparkStreaming/">sparkStreaming</a>
+  <time datetime="2018-07-28">2018-07-28</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;算法&#34;]">
+  <a class="row-title" href="/2017/05/07/line-gredient/">基于梯度下降法的——线性回归拟合</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2017-05-07">2017-05-07</time>
+</div>
+
+<div class="row" data-tags="[&#34;python&#34;,&#34;算法&#34;]">
+  <a class="row-title" href="/2017/05/07/line-square/">基于最小二乘法的——线性回归拟合</a>
+  <a class="chip" data-tone="python" href="/tags/python/">Python</a>
+  <time datetime="2017-05-07">2017-05-07</time>
+</div>
+
+<div class="row" data-tags="[&#34;算法&#34;]">
+  <a class="row-title" href="/2017/04/26/markov/">马尔科夫模型</a>
+  <a class="chip" data-tone="default" href="/tags/%E7%AE%97%E6%B3%95/">算法</a>
+  <time datetime="2017-04-26">2017-04-26</time>
+</div>
+
+<div class="row" data-tags="[&#34;算法&#34;,&#34;机器学习&#34;,&#34;matlab&#34;]">
+  <a class="row-title" href="/2017/04/07/machine-sjwl-2/">神经网络实现逻辑（异或）运算的思考</a>
+  <a class="chip" data-tone="default" href="/tags/%E7%AE%97%E6%B3%95/">算法</a>
+  <time datetime="2017-04-07">2017-04-07</time>
+</div>
+
+<div class="row" data-tags="[&#34;算法&#34;,&#34;机器学习&#34;,&#34;matlab&#34;]">
+  <a class="row-title" href="/2017/02/03/machine-sjwl-1/">人工神经网络实现简单的逻辑运算</a>
+  <a class="chip" data-tone="default" href="/tags/%E7%AE%97%E6%B3%95/">算法</a>
+  <time datetime="2017-02-03">2017-02-03</time>
+</div>
+
+
+  
+</section>
+</main>
+<footer class="wrap"><span>© 2026 ddxygq</span><div>
+<a href="/share/">资源分享</a><a href="/friends/">友情链接</a><a href="https://github.com/ddxygq" target="_blank" rel="noopener">GitHub ↗</a>
+</div></footer>
+<dialog id="searchbox" aria-label="全文搜索">
+  <form method="dialog"><svg><use href="#search"/></svg><input autofocus type="search" aria-label="搜索文章" placeholder="搜索标题、标签或正文…" autocomplete="off"><button aria-label="关闭搜索"><svg><use href="#close"/></svg></button></form>
+  <p role="status"></p><div class="results"></div>
+</dialog>
+<button id="top" aria-label="回到顶部" hidden><svg><use href="#arrow"/></svg></button>
+</body></html>
