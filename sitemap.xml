@@ -2,7 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://ddxygq.github.io/friends/index.html</loc>
+    <loc>https://ddxygq.github.io/about/index.html</loc>
+    
+    <lastmod>2026-12-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/2026/12/27/net-security-company/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -12,6 +21,15 @@
   
   <url>
     <loc>https://ddxygq.github.io/2026/12/27/personal-blog-themes/</loc>
+    
+    <lastmod>2026-12-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/friends/index.html</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -191,15 +209,6 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/about/index.html</loc>
-    
-    <lastmod>2026-12-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ddxygq.github.io/blog/index.html</loc>
     
     <lastmod>2026-12-27</lastmod>
@@ -308,7 +317,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/09/26/hive-hbase-user-table/</loc>
+    <loc>https://ddxygq.github.io/2018/11/04/hive-knowledge/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -317,7 +326,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/11/04/hive-knowledge/</loc>
+    <loc>https://ddxygq.github.io/2018/09/26/hive-hbase-user-table/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -389,7 +398,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter11-beauty/</loc>
+    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter12-datetime/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -398,7 +407,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter12-datetime/</loc>
+    <loc>https://ddxygq.github.io/2019/10/20/flask-chapter11-beauty/</loc>
     
     <lastmod>2026-12-27</lastmod>
     
@@ -632,7 +641,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/03/17/python-sytnax/</loc>
+    <loc>https://ddxygq.github.io/2019/06/09/qiniu-cdn/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -641,7 +650,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/06/09/qiniu-cdn/</loc>
+    <loc>https://ddxygq.github.io/2019/03/17/python-sytnax/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -659,7 +668,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/09/29/python-email/</loc>
+    <loc>https://ddxygq.github.io/2019/09/13/python-delete-mysql-bigdatadata/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -668,7 +677,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/09/13/python-delete-mysql-bigdatadata/</loc>
+    <loc>https://ddxygq.github.io/2018/09/29/python-email/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -803,7 +812,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/08/14/hive-mapjoin-error/</loc>
+    <loc>https://ddxygq.github.io/2019/06/25/hive-msck-repair-table/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -812,7 +821,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/06/25/hive-msck-repair-table/</loc>
+    <loc>https://ddxygq.github.io/2018/09/04/hive-orc/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -830,7 +839,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2018/09/04/hive-orc/</loc>
+    <loc>https://ddxygq.github.io/2018/08/14/hive-mapjoin-error/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -884,7 +893,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/05/07/flink-stream-table/</loc>
+    <loc>https://ddxygq.github.io/2019/01/12/gitment-issue/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -893,7 +902,7 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/2019/01/12/gitment-issue/</loc>
+    <loc>https://ddxygq.github.io/2019/05/07/flink-stream-table/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -966,6 +975,20 @@
   </url>
   
   <url>
+    <loc>https://ddxygq.github.io/tags/redis/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/python/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://ddxygq.github.io/tags/hive/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -987,20 +1010,6 @@
   </url>
   
   <url>
-    <loc>https://ddxygq.github.io/tags/redis/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/python/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ddxygq.github.io/tags/flask/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -1009,27 +1018,6 @@
   
   <url>
     <loc>https://ddxygq.github.io/tags/elasticsearch/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/flink/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/seo/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ddxygq.github.io/tags/%E6%B5%81%E9%87%8F/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1051,6 +1039,27 @@
   
   <url>
     <loc>https://ddxygq.github.io/tags/gitment/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/flink/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/seo/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/%E6%B5%81%E9%87%8F/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1128,6 +1137,13 @@
   
   <url>
     <loc>https://ddxygq.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ddxygq.github.io/tags/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

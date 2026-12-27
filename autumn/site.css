@@ -97,6 +97,10 @@ footer div {gap:22px}
 .prose a:hover {text-decoration:underline; text-underline-offset:4px}
 .prose img,.prose video,.prose iframe {max-width:100%}
 .prose img {height:auto; display:block; margin:20px auto}
+.about-contact {display:flex; flex-wrap:wrap; align-items:center; gap:16px 24px; padding:20px; background:var(--soft); border-radius:8px}
+.about-contact > div {flex:1 1 16em}
+.about-contact img {margin:0; border-radius:6px}
+.about-contact p {margin:0 0 .6em; color:var(--dim); font-size:.9em}
 .prose blockquote,.contents {margin:24px 0; background:var(--soft); padding:14px 22px; border-radius:8px; font-size:.95em}
 .prose blockquote {border-left:3px solid var(--rust)}
 .prose blockquote p {margin:.35em 0}
