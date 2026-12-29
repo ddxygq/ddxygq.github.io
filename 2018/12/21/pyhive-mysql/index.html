@@ -46,7 +46,7 @@
   <a class="back" href="/blog/">← 全部文章</a>
   <h1>Python查询hive结果保存到mysql的代码优化历程</h1>
   <div class="meta"><a href="/about/">ddxygq</a><time>2018-12-21</time>
-    <a href="/tags/python/"># python</a><a href="/tags/hive/"># hive</a><a href="/tags/mysql/"># mysql</a>
+    <a href="/tags/hive/"># hive</a><a href="/tags/python/"># python</a><a href="/tags/mysql/"># mysql</a>
   </div>
   <details class="contents" ><summary>文章目录</summary><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1%E3%80%81%E9%9C%80%E8%A6%81%E7%9A%84%E5%8C%85"><span class="toc-text">1、需要的包</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2%E3%80%81%E6%88%91%E4%BB%AC%E9%80%89%E6%8B%A9pyhive"><span class="toc-text">2、我们选择pyhive</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3%E3%80%81%E4%B8%8B%E9%9D%A2%E4%B8%BE%E4%B8%80%E4%B8%AA%E4%BE%8B%E5%AD%90"><span class="toc-text">3、下面举一个例子</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4%E3%80%81%E4%BB%A3%E7%A0%81%E7%AE%80%E5%8C%96"><span class="toc-text">4、代码简化</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5%E3%80%81%E7%BB%93%E6%9E%9C%E5%BE%88%E7%94%9C"><span class="toc-text">5、结果很甜</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6%E3%80%81Python%E6%93%8D%E4%BD%9CHive%E4%BA%8B%E5%8A%A1%E8%A1%A8"><span class="toc-text">6、Python操作Hive事务表</span></a></li></ol></details>
   <div class="prose"><p>由于hive查询结果是不能直接保存到mysql的，有人会用sqoop，相对还是不方便。当然了，肯定还有一些其它的hive~mysql互导工具，通常我们用python驱动hiveserver2，hivecli官方并不建议，也利用python将结果保存到mysql。那么python操作hive查询结果保存到mysql过程是怎么样的呢？</p>
